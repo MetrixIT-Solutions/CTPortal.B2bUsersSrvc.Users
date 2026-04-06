@@ -1,0 +1,16 @@
+{
+    "ctpadmin.skillworksit.com": "swit",
+    "ctpadmin.teksolveit.com": "teksolve",
+    "ctpadmin.epicitsol.com": "epicit",
+    "ctpadmin.metrixit.com": "metrix",
+
+    "localhost:4222": "swit",
+    "localhost:4228": "teksolve",
+    "localhost:4226": "epicit",
+    "localhost:4223": "metrix",
+
+    "192.168.68.62:4222": "swit",
+    "192.168.68.62:4228": "teksolve",
+    "192.168.68.62:4226": "epicit",
+    "192.168.68.62:4223": "metrix"
+}

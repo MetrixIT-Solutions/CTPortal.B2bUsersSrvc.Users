@@ -1,0 +1,24 @@
+{
+    "appName": "CT(Candidates Tracking) Portal Partners - B2B Users API Service",
+    "license": "Copyright (C) SkillworksIT Solutions Pvt Ltd - All Rights Reserved. Unauthorized copying of this file, via any medium is strictly prohibited. Proprietary and confidential. Written by Skillworks IT <contact@skillworksit.com>, Aug 2024",
+    "mySalt": "90889ff4575280f5af56c1ca1aab4ae7",
+    "mySaltLen": 32,
+
+    "logName": "ctpB2BUsersApiLogger",
+    "logFilesPath": "logs/ctpb2busers.api.log",
+    "logDtPattern": "YYMMDD",
+    "logFilesLevel": "debug",
+
+    "mobSsnExprType": "days",
+    "mobSsnExpr": 90,
+    "webSsnExprType": "days",
+    "webSsnExpr": 8,
+    "otpSsnExprType": "minutes",
+    "otpSsnExpr": 10,
+
+    "collB2BUsers": "b2b_users",
+    "collB2BUsersMeetings": "b2b_users_meetings",
+    "collB2BUsersSsns": "b2b_users_ssns",
+    "collB2BUsersSsnsClsd": "b2b_users_ssns_clsd",
+    "collB2BNotfications": "b2b_users_notices"
+}

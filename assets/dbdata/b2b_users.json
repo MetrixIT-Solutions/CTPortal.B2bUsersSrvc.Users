@@ -1,0 +1,59 @@
+[
+  {
+    "_id": "CTB2BTEKSOLVE1000001",
+    "idSeq": {
+      "seq": "USA20240810",
+      "cCode": "USA",
+      "year": 2024,
+      "month": 8,
+      "day": 10
+    },
+    "b2b": "CTB2BP100001",
+    "b2bName": "Teksolve IT Solutions Pvt Ltd",
+    "b2bCode": "teksolve",
+    "org": "CTB2BP100001",
+    "orgName": "Teksolve IT Solutions Pvt Ltd",
+    "orgCode": "teksolve",
+    "orgs": ["CTB2BP100001"],
+
+    "name": "Super User",
+    "fName": "Super",
+    "lName": "User",
+    "emID": "admin@teksolveit.com",
+    "mobCc": "+1",
+    "mobNum": "4696458884",
+    "mobCcNum": "+1 4696458884",
+    "refUID": "teksolve:superuser",
+    "myPrimary": "teksolve:admin@teksolveit.com",
+    "mpType": "Email",
+    "mpVerifyFlag": true,
+
+    "hNum": "6701 Carmel Road",
+    "area": "Suite #100",
+    "aLocality": "",
+    "zip": "28226",
+    "city": "Charlotte",
+    "state": "North Carolina",
+    "sCode": "NC",
+    "country": "United States of America",
+    "cCode": "USA",
+
+    "uStatus": "Active",
+    "userType": "App",
+    "userRole": "Super User",
+    "logPswd": "c6e99198f858ec769ee1dfcb4e5625f3fa18a1e51164ae838d372ca5326cdb09295dc3a73052c51c3f72ee365e36668f84ca1fa0b4c0c5d0f8fe910b906970b9",
+    "logPswdLav": "9fa8744906ec343f72fc4acee6336c10",
+
+    "delFlag": false,
+    "cuType": "Admin",
+    "cUser": "CTPADU100001",
+    "cuName": "Super Admin",
+    "cDate": ISODate("2024-08-10T11:27:16.000+05:30"),
+    "cDtStr": "2024-08-10 05:57:16",
+    "uuType": "Admin",
+    "uUser": "CTPADU100001",
+    "uuName": "Super Admin",
+    "uDate": ISODate("2024-08-10T11:27:16.000+05:30"),
+    "uDtStr": "2024-08-10 05:57:16"
+  }
+]
